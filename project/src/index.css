@@ -1,0 +1,38 @@
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg-deep: #0d1b2a;
+  --bg-panel: #1a2d42;
+  --bg-card: #1e3450;
+  --bg-card-light: #223d5e;
+  --accent-blue: #2e7de9;
+  --accent-blue-light: #3d8ff5;
+  --accent-teal: #1db8c8;
+  --text-primary: #ffffff;
+  --text-secondary: #a8bdd0;
+  --text-muted: #6b8aa8;
+  --border-color: #2a4060;
+  --input-bg: #0f2236;
+  --sidebar-width: 180px;
+  --font: 'Inter', sans-serif;
+}
+
+body {
+  font-family: var(--font);
+  background: var(--bg-deep);
+  color: var(--text-primary);
+  min-height: 100vh;
+}
+
+button {
+  cursor: pointer;
+  font-family: var(--font);
+}
+
+input {
+  font-family: var(--font);
+}

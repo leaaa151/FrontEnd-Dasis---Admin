@@ -1,0 +1,43 @@
+.kelas-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 16px;
+}
+
+.kelas-card {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.kelas-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.kelas-card__name {
+  font-size: 15px;
+  font-weight: 700;
+  color: var(--text-primary);
+}
+
+.kelas-card__badge {
+  background: var(--accent-blue);
+  color: white;
+  font-size: 11px;
+  padding: 3px 10px;
+  border-radius: 50px;
+  font-weight: 500;
+}
+
+.kelas-card__detail {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.kelas-card__wali {
+  font-size: 12px;
+  color: var(--text-muted);
+}

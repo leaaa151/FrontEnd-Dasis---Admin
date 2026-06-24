@@ -1,0 +1,60 @@
+.siswa-list-page {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.siswa-page-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  cursor: pointer;
+  transition: background 0.15s;
+}
+
+.siswa-page-card:hover {
+  background: var(--bg-card-light);
+}
+
+.siswa-page-card__avatar {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  background: var(--accent-blue);
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: 18px;
+  flex-shrink: 0;
+}
+
+.siswa-page-card__info {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  flex: 1;
+}
+
+.siswa-page-card__name {
+  font-size: 14px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.siswa-page-card__nisn {
+  font-size: 11px;
+  color: var(--text-muted);
+}
+
+.siswa-page-card__kelas {
+  font-size: 11px;
+  color: var(--accent-teal);
+  font-weight: 500;
+}
+
+.siswa-page-card__arrow {
+  color: var(--text-muted);
+  font-size: 20px;
+}
